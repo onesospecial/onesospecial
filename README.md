@@ -1,1 +1,1 @@
-Lead Analyst of BlackHub Games
+Lead/Senior Product Analyst | GameDev | AI/ML
